@@ -1,0 +1,39 @@
+# LEND
+
+### Ultra-Long-Context Speculative Decoding Needs Only One Reader
+
+Xiaolin Lin<sup>1</sup>, Jingcun Wang<sup>1</sup>, Kai-Chiang Wu<sup>2</sup>, Bing Li<sup>3</sup>, Grace Li Zhang<sup>1</sup>
+
+<sup>1</sup>TU Darmstadt, <sup>2</sup>NYCU, <sup>3</sup>TU Ilmenau
+
+> **Code coming soon.** We will release the code in this repository.
+
+![Figure 1 of the paper: acceptance length and KV cache up to 128K tokens](assets/teaser.png)
+
+*Figure 1 of the paper (Qwen3.5-4B; drafters trained on at most 4K tokens).* (a) Tokens accepted per step on short inputs and on inputs of 32K, 64K and 128K tokens. (b) The drafter's own KV cache per request.
+
+In speculative decoding, a small drafter predicts several tokens ahead, and the target model checks them in one pass. On long inputs, the drafter usually reads the whole input again, although the target has already read it. **LEND** (learn near, borrow far) trains the drafter to read only the last 128 tokens and lets it borrow **one group of the target's attention heads** to find everything else in the target's KV cache.
+
+With Qwen3.5-4B and training inputs of up to 4K tokens, LendSpark (DSpark built on LEND)
+
+- averages **4.91 tokens accepted per step** over 20 long-input sets from 32K to 1M tokens, against 1.87 for DSpark,
+- keeps **2.5 MiB of KV cache** at every input length, against 20 GiB for DSpark at 1M tokens,
+- decodes **3.1–3.4× as fast as the target alone** from 32K to 1M tokens in SGLang.
+
+## Method
+
+![Figure 3 of the paper: the method](assets/method.png)
+
+*Figure 3 of the paper: LEND at inference (target Qwen3.5-4B).* (a) Near read (orange): every draft layer reads the last 128 tokens with its own trained heads. Far read (purple): it reads the whole input with frozen copies of one head group of target layer 19, using the keys and values that the target has cached. (b) Inside a draft layer, the far read is repeated to 16 heads, scaled by a gate computed from the near read, and added to the near read. Snowflakes: frozen; flames: trainable; dashed: optional. Gate values and picked cells are schematic.
+
+DFlash, DSpark and other drafters can be built on LEND without changing their training.
+
+## Citation
+
+```bibtex
+@misc{lin2026lend,
+  title  = {{LEND}: Ultra-Long-Context Speculative Decoding Needs Only One Reader},
+  author = {Lin, Xiaolin and Wang, Jingcun and Wu, Kai-Chiang and Li, Bing and Zhang, Grace Li},
+  year   = {2026}
+}
+```

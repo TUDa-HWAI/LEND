@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper below."
+title: "LEND"
+abstract: "Code of the paper LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader (code coming soon)."
+authors: &authors
+  - family-names: "Lin"
+    given-names: "Xiaolin"
+    affiliation: "TU Darmstadt"
+  - family-names: "Wang"
+    given-names: "Jingcun"
+    affiliation: "TU Darmstadt"
+  - family-names: "Wu"
+    given-names: "Kai-Chiang"
+    affiliation: "NYCU"
+  - family-names: "Li"
+    given-names: "Bing"
+    affiliation: "TU Ilmenau"
+  - family-names: "Zhang"
+    given-names: "Grace Li"
+    affiliation: "TU Darmstadt"
+preferred-citation:
+  type: unpublished
+  title: "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader"
+  authors: *authors
+  year: 2026
