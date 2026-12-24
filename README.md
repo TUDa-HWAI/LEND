@@ -26,7 +26,7 @@ With Qwen3.5-4B and training inputs of up to 4K tokens, LendSpark (DSpark built 
 
 *Figure 3 of the paper: LEND at inference (target Qwen3.5-4B).* (a) Near read (orange): every draft layer reads the last 128 tokens with its own trained heads. Far read (purple): it reads the whole input with frozen copies of one head group of target layer 19, using the keys and values that the target has cached. (b) Inside a draft layer, the far read is repeated to 16 heads, scaled by a gate computed from the near read, and added to the near read. Snowflakes: frozen; flames: trainable; dashed: optional. Gate values and picked cells are schematic.
 
-DFlash, DSpark and other drafters can be built on LEND without changing their training.
+Parallel drafters such as DFlash and DSpark can be built on LEND without changing their training.
 
 ## Citation
 
