@@ -6,7 +6,7 @@ Xiaolin Lin<sup>1</sup>, Jingcun Wang<sup>1</sup>, Kai-Chiang Wu<sup>2</sup>, Bi
 
 <sup>1</sup>TU Darmstadt, <sup>2</sup>NYCU, <sup>3</sup>TU Ilmenau
 
-> **Code coming soon.** We will release the code in this repository.
+> **Code coming soon.** We will release our code, the complete evaluation suite and the reproduction scripts in this repository shortly.
 
 ![Figure 1 of the paper: acceptance length and KV cache up to 128K tokens](assets/teaser.png)
 
