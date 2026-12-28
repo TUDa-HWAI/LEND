@@ -24,6 +24,18 @@ With Qwen3.5-4B and training inputs of up to 4K tokens, LendSpark (DSpark built 
 - decodes **3.1–3.4× as fast as the target alone** from 32K to 1M tokens in SGLang,
 - needs **no selection during training**, yet supports it at inference with the same weights: reading only 1,024 selected positions of the target's KV cache instead of all of them changes acceptance by at most 0.02 tokens per step on average at each length from 32K to 128K tokens.
 
+## Speed
+
+**Drafting takes about the same time at every input length.** The draft pass of LendSpark takes 1.89 ms with 4K input tokens and 1.97 ms with 1M, while that of DSpark grows from 1.63 to 8.66 ms. Apart from the target's own pass, a decoding round of LendSpark costs as much at 1M tokens as at 4K.
+
+<img src="assets/round.png" alt="Figure 5 of the paper: cost of a decoding round at 1M tokens" width="640">
+
+*Figure 5 of the paper: cost of a decoding round on RULER at 1M tokens (Qwen3.5-4B in SGLang on one H100 GPU, a single request open).* (a) Time of a round, split into the target's verification pass and the drafter's pass. (b) Time per output token.
+
+<img src="assets/concurrency.png" alt="Figure 6 of the paper: decoding speedup with up to 16 requests open" width="640">
+
+*Figure 6 of the paper: decoding speedup with up to 16 requests open (Qwen3.5-4B in SGLang on one H100 GPU), over the target alone at the same number of requests, without the prefill.* In (b), every request generates 4,096 tokens.
+
 ## Supported Models
 
 <table>
