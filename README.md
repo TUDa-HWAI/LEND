@@ -24,12 +24,12 @@ With Qwen3.5-4B and training inputs of up to 4K tokens, LendSpark (DSpark built 
 
 ## Supported Models
 
-| Target model | LendFlash | LendSpark | LendFly2 |
-|---|:---:|:---:|:---:|
-| [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) | ✅ | ✅ | ✅ |
-| [Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B) | ✅ | ✅ | ✅ |
-| [MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) | – | ✅ | – |
-| Qwen4 | *Coming soon* | | |
+| Target model | LendFlash | LendSpark | LendFly2 | LendMTP | LendSpine2 |
+|---|:---:|:---:|:---:|:---:|:---:|
+| [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) | ✅ | ✅ | ✅ | – | – |
+| [Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B) | ✅ | ✅ | ✅ | – | – |
+| [MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) | – | ✅ | – | – | – |
+| Qwen4 | – | – | – | *Coming soon* | *Coming soon* |
 
 ✅: trained and evaluated in the paper. We will upload the drafter weights to Hugging Face and link them in this table. LendFlash, LendSpark and LendFly2 are DFlash, DSpark and DFly2 built on LEND.
 
