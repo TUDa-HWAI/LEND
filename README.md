@@ -3,6 +3,7 @@
 ### Ultra-Long-Context Speculative Decoding Needs Only One Reader
 
 [![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b.svg)](https://cdn.jsdelivr.net/gh/TUDa-HWAI/LEND@main/paper/LEND.pdf)
+[![Project page](https://img.shields.io/badge/Project-page-2f6fe4.svg)](https://tuda-hwai.github.io/projects/LEND/)
 
 Xiaolin Lin<sup>1</sup>, Jingcun Wang<sup>1</sup>, Kai-Chiang Wu<sup>2</sup>, Bing Li<sup>3</sup>, Grace Li Zhang<sup>1</sup>
 
