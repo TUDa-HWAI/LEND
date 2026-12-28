@@ -63,7 +63,7 @@ With Qwen3.5-4B and training inputs of up to 4K tokens, LendSpark (DSpark built 
     <td align="center">–</td>
   </tr>
   <tr>
-    <td>Qwen4</td>
+    <td><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">Qwen4-35B-A3B</a></td>
     <td align="center">–</td>
     <td align="center">–</td>
     <td align="center">–</td>
