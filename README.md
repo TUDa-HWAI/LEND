@@ -21,7 +21,8 @@ With Qwen3.5-4B and training inputs of up to 4K tokens, LendSpark (DSpark built 
 
 - averages **4.91 tokens accepted per step** over 20 long-input sets from 32K to 1M tokens, against 1.87 for DSpark,
 - keeps **2.5 MiB of KV cache** at every input length, against 20 GiB for DSpark at 1M tokens,
-- decodes **3.1–3.4× as fast as the target alone** from 32K to 1M tokens in SGLang.
+- decodes **3.1–3.4× as fast as the target alone** from 32K to 1M tokens in SGLang,
+- needs **no selection during training**, yet supports it at inference with the same weights: reading only 1,024 selected positions of the target's KV cache instead of all of them changes acceptance by at most 0.02 tokens per step on average at each length from 32K to 128K tokens.
 
 ## Supported Models
 
