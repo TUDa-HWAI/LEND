@@ -2,6 +2,8 @@
 
 ### Ultra-Long-Context Speculative Decoding Needs Only One Reader
 
+[![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b.svg)](paper/LEND.pdf)
+
 Xiaolin Lin<sup>1</sup>, Jingcun Wang<sup>1</sup>, Kai-Chiang Wu<sup>2</sup>, Bing Li<sup>3</sup>, Grace Li Zhang<sup>1</sup>
 
 <sup>1</sup>TU Darmstadt, <sup>2</sup>NYCU, <sup>3</sup>TU Ilmenau
