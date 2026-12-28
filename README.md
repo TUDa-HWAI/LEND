@@ -24,12 +24,52 @@ With Qwen3.5-4B and training inputs of up to 4K tokens, LendSpark (DSpark built 
 
 ## Supported Models
 
-| Target model | LendFlash<br>(DFlash) | LendSpark<br>(DSpark) | LendFly2<br>(DFly2) | LendMTP<br>(DMTP) | LendSpine2<br>(DSpine2) |
-|---|:---:|:---:|:---:|:---:|:---:|
-| [Qwen3.5-4B](https://huggingface.co/Qwen/Qwen3.5-4B) | ✅ | ✅ | ✅ | – | – |
-| [Qwen3.5-9B](https://huggingface.co/Qwen/Qwen3.5-9B) | ✅ | ✅ | ✅ | – | – |
-| [MiniCPM5-15B-A2.5B](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) | – | ✅ | – | – | – |
-| Qwen4 | – | – | – | *Coming soon* | *Coming soon* |
+<table>
+  <tr>
+    <th rowspan="2">Target model</th>
+    <th colspan="3"><a href="paper/LEND.pdf">Paper</a></th>
+    <th colspan="2">Upcoming</th>
+  </tr>
+  <tr>
+    <th>LendFlash<br>(DFlash)</th>
+    <th>LendSpark<br>(DSpark)</th>
+    <th>LendFly2<br>(DFly2)</th>
+    <th>LendMTP<br>(DMTP)</th>
+    <th>LendSpine2<br>(DSpine2)</th>
+  </tr>
+  <tr>
+    <td><a href="https://huggingface.co/Qwen/Qwen3.5-4B">Qwen3.5-4B</a></td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">–</td>
+    <td align="center">–</td>
+  </tr>
+  <tr>
+    <td><a href="https://huggingface.co/Qwen/Qwen3.5-9B">Qwen3.5-9B</a></td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">✅</td>
+    <td align="center">–</td>
+    <td align="center">–</td>
+  </tr>
+  <tr>
+    <td><a href="https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B">MiniCPM5-15B-A2.5B</a></td>
+    <td align="center">–</td>
+    <td align="center">✅</td>
+    <td align="center">–</td>
+    <td align="center">–</td>
+    <td align="center">–</td>
+  </tr>
+  <tr>
+    <td>Qwen4</td>
+    <td align="center">–</td>
+    <td align="center">–</td>
+    <td align="center">–</td>
+    <td align="center"><em>Coming soon</em></td>
+    <td align="center"><em>Coming soon</em></td>
+  </tr>
+</table>
 
 ✅: trained and evaluated in the paper. We will upload the drafter weights to Hugging Face and link them in this table. In parentheses: the drafter that is built on LEND.
 
