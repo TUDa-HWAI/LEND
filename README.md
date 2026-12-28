@@ -2,7 +2,7 @@
 
 ### Ultra-Long-Context Speculative Decoding Needs Only One Reader
 
-[![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b.svg)](https://cdn.jsdelivr.net/gh/xlim1997/LEND@main/paper/LEND.pdf)
+[![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b.svg)](https://cdn.jsdelivr.net/gh/TUDa-HWAI/LEND@main/paper/LEND.pdf)
 
 Xiaolin Lin<sup>1</sup>, Jingcun Wang<sup>1</sup>, Kai-Chiang Wu<sup>2</sup>, Bing Li<sup>3</sup>, Grace Li Zhang<sup>1</sup>
 
@@ -27,7 +27,7 @@ With Qwen3.5-4B and training inputs of up to 4K tokens, LendSpark (DSpark built 
 <table>
   <tr>
     <th rowspan="2">Target model</th>
-    <th colspan="3"><a href="https://cdn.jsdelivr.net/gh/xlim1997/LEND@main/paper/LEND.pdf">Paper</a></th>
+    <th colspan="3"><a href="https://cdn.jsdelivr.net/gh/TUDa-HWAI/LEND@main/paper/LEND.pdf">Paper</a></th>
     <th colspan="2">Upcoming</th>
   </tr>
   <tr>
