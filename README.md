@@ -72,7 +72,7 @@ With Qwen3.5-4B and training inputs of up to 4K tokens, LendSpark (DSpark built 
   </tr>
 </table>
 
-**Trained only on sequences of up to 4K tokens, and only on [Open-PerfectBlend](https://huggingface.co/datasets/mlabonne/open-perfectblend).** This holds for every drafter marked ✅: the prompts come from Open-PerfectBlend, each target writes the responses for its own drafters, and no long-context data is used. The same drafters handle inputs of up to 1M tokens.
+**Trained only on sequences of up to 4K tokens, and only on [Open-PerfectBlend](https://huggingface.co/datasets/mlabonne/open-perfectblend).** This holds for every drafter marked ✅: the prompts come from Open-PerfectBlend, each target writes the responses for its own drafters with thinking off, and no long-context data is used. We estimate that this is about 0.59B tokens per epoch, or about 1.8B tokens over the three epochs of training. The same drafters handle inputs of up to 1M tokens.
 
 ✅: trained and evaluated in the paper. We will upload the drafter weights to Hugging Face and link them in this table. In parentheses: the drafter that is built on LEND.
 
