@@ -18,8 +18,13 @@ authors: &authors
   - family-names: "Zhang"
     given-names: "Grace Li"
     affiliation: "TU Darmstadt"
+repository-code: "https://github.com/TUDa-HWAI/LEND"
+url: "https://tuda-hwai.github.io/projects/LEND/"
 preferred-citation:
-  type: unpublished
+  type: article
   title: "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader"
   authors: *authors
   year: 2026
+  journal: "arXiv preprint arXiv:2612.45079"
+  doi: "10.48550/arXiv.2612.45079"
+  url: "https://arxiv.org/abs/2612.45079"
