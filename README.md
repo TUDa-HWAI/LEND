@@ -109,3 +109,34 @@ Parallel drafters such as DFlash and DSpark can be built on LEND without changin
   primaryClass  = {cs.CL}
 }
 ```
+
+## Acknowledgements
+
+LEND builds on many open-source projects. We thank their authors and communities.
+
+**Training and drafters**
+
+- [DeepSpec](https://github.com/deepseek-ai/DeepSpec): the training and evaluation framework that our code extends, with DSpark and DFlash
+- [AngelSpec](https://github.com/Tencent/AngelSpec): the Muon optimizer, the learning-rate schedule and the components of DFly2
+- [SpecForge](https://github.com/sgl-project/SpecForge): parts of the training code, through DeepSpec and LongSpark; its loss kernel draws on [Unsloth](https://github.com/unslothai/unsloth) and [Liger-Kernel](https://github.com/linkedin/Liger-Kernel)
+- [DFlash](https://github.com/z-lab/dflash): the drafter behind LendFlash
+- [LongSpark](https://github.com/Hao-Yuan-He/LongSpark): a baseline with a fixed-cost drafter, and the CodeSpan evaluation set
+
+**Serving and kernels**
+
+- [SGLang](https://github.com/sgl-project/sglang): the serving engine in which we run LEND and measure its speed
+- [FlashAttention](https://github.com/Dao-AILab/flash-attention) and [SGLang's version of it](https://github.com/sgl-project/sgl-flash-attn): the attention kernel into which we build the selection of far positions
+- [Flash Linear Attention](https://github.com/fla-org/flash-linear-attention): the linear-attention layers of Qwen3.5
+- [PyTorch](https://github.com/pytorch/pytorch), [Transformers](https://github.com/huggingface/transformers) and [Triton](https://github.com/triton-lang/triton)
+- [YaRN](https://github.com/jquesnelle/yarn): the context extension for inputs beyond the native window
+
+**Models and training data**
+
+- [Qwen3.5](https://huggingface.co/Qwen) and [MiniCPM5](https://huggingface.co/openbmb): the target models
+- [Open-PerfectBlend](https://huggingface.co/datasets/mlabonne/open-perfectblend): the training prompts
+- [LongAlign](https://github.com/THUDM/LongAlign): the long-context training data of the baselines marked "+ LongAlign" in the paper
+
+**Evaluation sets**
+
+- General-purpose: [GSM8K](https://github.com/openai/grade-school-math), [MATH-500](https://github.com/openai/prm800k), [AIME 2025](https://maa.org/maa-invitational-competitions/), [MBPP](https://github.com/google-research/google-research/tree/master/mbpp), [HumanEval](https://github.com/openai/human-eval), [LiveCodeBench](https://github.com/LiveCodeBench/LiveCodeBench), [MT-Bench](https://github.com/lm-sys/FastChat), [Alpaca](https://github.com/tatsu-lab/stanford_alpaca), [Arena-Hard v2](https://github.com/lmarena/arena-hard-auto)
+- Long inputs: [LongSpec](https://github.com/sail-sg/LongSpec), [CodeSpan](https://github.com/Hao-Yuan-He/LongSpark), [LongSWE (LongCodeBench)](https://openreview.net/forum?id=GFPoM8Ylp8), [AgentLongBench](https://arxiv.org/abs/2601.20730), [SWE-bench](https://github.com/SWE-bench/SWE-bench), [RULER](https://github.com/NVIDIA/RULER), [MemAgent](https://github.com/BytedTsinghua-SIA/MemAgent)
