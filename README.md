@@ -101,8 +101,11 @@ Parallel drafters such as DFlash and DSpark can be built on LEND without changin
 
 ```bibtex
 @misc{lin2026lend,
-  title  = {{LEND}: Ultra-Long-Context Speculative Decoding Needs Only One Reader},
-  author = {Lin, Xiaolin and Wang, Jingcun and Wu, Kai-Chiang and Li, Bing and Zhang, Grace Li},
-  year   = {2026}
+  title         = {{LEND}: Ultra-Long-Context Speculative Decoding Needs Only One Reader},
+  author        = {Lin, Xiaolin and Wang, Jingcun and Wu, Kai-Chiang and Li, Bing and Zhang, Grace Li},
+  year          = {2026},
+  eprint        = {2612.45079},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL}
 }
 ```
